@@ -1,0 +1,10 @@
+{
+  "tv": {
+    "ip_address": "YOUR_TV_IP_ADDRESS",
+    "token": null
+  },
+  "smartthings": {
+    "token": "YOUR_SMARTTHINGS_TOKEN",
+    "device_id": "YOUR_DEVICE_ID"
+  }
+}
